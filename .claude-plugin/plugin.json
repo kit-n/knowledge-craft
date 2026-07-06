@@ -1,0 +1,14 @@
+{
+  "name": "knowledge-craft",
+  "version": "0.1.0",
+  "description": "Engineer curated knowledge libraries for Claude: skill-library design methodology, a QA-gated corpus build pipeline with five specialist agents, adversarial document playtesting, and a safe file-hoard organizer.",
+  "keywords": [
+    "skills",
+    "knowledge-base",
+    "documentation",
+    "qa",
+    "agents",
+    "corpus",
+    "progressive-disclosure"
+  ]
+}
