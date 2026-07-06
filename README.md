@@ -54,4 +54,4 @@ skill costs context in every session.
 
 ## License
 
-Pending — see repository metadata.
+MIT — see [LICENSE](LICENSE).
